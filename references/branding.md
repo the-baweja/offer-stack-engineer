@@ -27,7 +27,8 @@ const BRAND_NAME = "BAWEJA MEDIA";           // Appears in headers, cover pages,
 const BRAND_WEBSITE = "bawejamedia.com";     // Appears in footer and closing page
 const BRAND_TAGLINE = "Clear thinking. Disciplined systems. Growth decisions grounded in signal.";
 const CTA_URL = "https://sannidhyabaweja.com/go/c/skill-offer-stack-engineer"; // CTA button destination
-const CTA_HEADING = "Want Baweja Media to work on your ads with you?"; // CTA heading, never mention an audit or anything free
+const CTA_HEADING = "Want to work with us?"; // CTA heading, never mention an audit or anything free
+const CTA_LINE = "We'll understand where your business is right now, where you want to take it, and what it will take. Then we'll tell you straight how working together would look."; // line under the heading
 const CTA_TEXT = "Book a Discovery Call →"; // CTA button text, always exactly this
 ```
 
